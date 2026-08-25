@@ -30,7 +30,7 @@
 
 **Top Overall Contributors**
 
-[![committers.top badge](https://user-badge.committers.top/ghana_private/sedegah.svg)](https://user-badge.committers.top/ghana_private/sedegah)
+[![committers.top badge](https://user-badge.committers.top/ghana_public/sedegah.svg)](https://user-badge.committers.top/ghana_public/sedegah)
 
 ---
 
