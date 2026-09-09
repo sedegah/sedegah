@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kimathi.tech-A78BFA?style=for-the-badge&logo=vercel&logoColor=white)](https://www.kimathi.tech)
+[![Portfolio](https://img.shields.io/badge/Portfolio-kimathi.tech-A78BFA?style=for-the-badge&logo=vercel&logoColor=white)]([http://elikplim.vercel.app/])
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kimathi-sedegah)
 [![Email](https://img.shields.io/badge/Email-sedkim370@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sedkim370@gmail.com)
 [![CodeCadence](https://img.shields.io/badge/CodeCadence-codecadence.dev-302b63?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.codecadence.dev)
